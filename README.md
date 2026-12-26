@@ -2,16 +2,16 @@
 
 Agile team project developed for practical assignment using Git and GitHub for collaboration and version control.
 
-##Team Members
+##Team Members:
 -Tanvi Dighe
 -Mahek Sayyad
 -Pranali Shinde
 
-##Tools Used
+##Tools Used:
 -GitHub
 -Agile Board
 -Markdown
 
-##Branching Strategy
+##Branching Strategy:
 -main:stable code
 -feature branches: individual features
